@@ -91,10 +91,30 @@
 
 ---
 
-### 🔥 Contribution Streak
+## 🏆 Achievements & Certifications
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=SubhadeepSarkar04&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</div>
+<details open>
+<summary><b>🎓 Machine Learning & AI</b></summary>
+<br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0284C7,50:1E3A8A,100:0F172A&height=110&section=footer" width="100%" alt="Footer Wave" />
+- Applied Machine Learning in Python — **University of Michigan** ([Certificate](https://www.coursera.org))
+- AWS Cloud Clubs Machine Learning Camper — **AWS Community** ([Certificate](#))
+
+</details>
+
+<details open>
+<summary><b>☁️ Cloud Computing</b></summary>
+<br/>
+
+- Cloud Computing — **NPTEL Online Certification** ([Certificate](#))
+
+</details>
+
+<details>
+<summary><b>🏅 Academic Highlights</b></summary>
+<br/>
+
+- **Vellore Institute of Technology** — B.Tech in Computer Science and Engineering (AI/ML) (`8.89 / 10 CGPA`)
+- **Holy Cross School** — Secondary Education, ICSE (`90.33%`)
+
+</details>
