@@ -1,0 +1,16 @@
+<svg width="1200" height="220" viewBox="0 0 1200 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="50%" stop-color="#1E3A8A" />
+      <stop offset="100%" stop-color="#0284C7" />
+    </linearGradient>
+  </defs>
+  <path d="M0 0H1200V165C1020 225 820 125 600 175C380 225 180 135 0 180V0Z" fill="url(#bg)" />
+  <text x="600" y="92" text-anchor="middle" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="48" font-weight="700">
+    Subhadeep Sarkar
+  </text>
+  <text x="600" y="132" text-anchor="middle" fill="#BAE6FD" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="500">
+    AI/ML Engineer  |  Backend &amp; Cloud Developer
+  </text>
+</svg>
