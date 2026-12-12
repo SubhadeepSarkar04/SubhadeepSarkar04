@@ -1,6 +1,6 @@
 <!-- Hero Wave Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0284C7&height=200&section=header&text=Subhadeep%20Sarkar&fontSize=48&fontColor=F8FAFC&fontAlignY=38&desc=AI%2FML%20Engineer%20%7C%20Backend%20%26%20Cloud%20Developer&descAlignY=58&descSize=18" width="100%" alt="Subhadeep Sarkar Header" />
+  <img src="./header.svg" width="100%" alt="Subhadeep Sarkar Header" />
 
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Building+Autonomous+Multi-Agent+Systems+(LangGraph);Architecting+Production+RAG+%26+NLP+Pipelines;Deploying+Containerized+FastAPI+%26+AWS+Microservices" alt="Typing SVG" />
