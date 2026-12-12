@@ -27,7 +27,7 @@
     <td width="55%" valign="top">
       <h3>👨‍💻 Engineering Snapshot</h3>
       <ul>
-        <li>🎓 <b>Education:</b> B.Tech CSE (AI & ML), VIT Bhopal — <code>8.83 CGPA</code> (2027 Batch)</li>
+        <li>🎓 <b>Education:</b> B.Tech CSE (AI & ML), VIT Bhopal — <code>8.89 CGPA</code> (2027 Batch)</li>
         <li>💼 <b>Internship:</b> AI/ML Intern at <b>MPOnline Limited</b> — shipped end-to-end RAG, Computer Vision, RL & Recommender systems</li>
         <li>🤖 <b>Core Focus:</b> Multi-agent orchestration (<b>LangGraph</b>), grounded <b>RAG</b> pipelines, and self-healing execution sandboxes</li>
         <li>☁️ <b>Cloud & Infra:</b> Packaging & deploying microservices with <b>Docker</b>, <b>AWS (ECS, EKS, Fargate, S3, IAM)</b>, <b>Render</b> & <b>Vercel</b></li>
