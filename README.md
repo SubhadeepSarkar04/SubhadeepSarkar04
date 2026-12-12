@@ -91,13 +91,10 @@
 
 ---
 
-### 🏆 GitHub Trophies & Contribution Activity
+### 🔥 Contribution Streak
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=SubhadeepSarkar04&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=6" alt="GitHub Trophies" />
-  <br /><br />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SubhadeepSarkar04&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution Graph" />
+  <img src="https://streak-stats.demolab.com?user=SubhadeepSarkar04&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
 
-<!-- Footer Wave -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0284C7,50:1E3A8A,100:0F172A&height=110&section=footer" width="100%" alt="Footer Wave" />
